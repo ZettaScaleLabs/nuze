@@ -1,0 +1,12 @@
+Zenoh 1.10.2 and Keyexpr Autocanonization
+
+GitHub diff: https://github.com/ZettaScaleLabs/nu-zenoh/compare/v0.5.1..v0.5.2
+
+New commands (experimental):
+- `zenoh keyexpr autocanonize`
+
+Dependencies:
+- Bump Zenoh from 1.10.1 to 1.10.2.
+
+Miscellaneous:
+- Renamed `x.nu` to `.env.nu`.
